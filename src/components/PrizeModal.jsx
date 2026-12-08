@@ -4,16 +4,16 @@ import './PrizeModal.css';
 
 const PRIZE_IMAGES = [
   {
-    src: '/prize/prize-1.png',
-    caption: 'Redragon H260 RGB White — Front-Side Profile & Boom Mic',
+    src: '/prize/prize-1.jpg',
+    caption: 'Fantech HG32 Loop 7.1 Neo Black — Front-Side Profile & Boom Mic',
   },
   {
     src: '/prize/prize-2.jpg',
-    caption: 'Redragon H260 RGB White — Dynamic RGB Earcup Lighting',
+    caption: 'Fantech HG32 Loop 7.1 Neo Black — RGB Infinity Earcup Lighting',
   },
   {
     src: '/prize/prize-3.jpg',
-    caption: 'Redragon H260 RGB White — Ergonomic Headband & Memory Foam Cushions',
+    caption: 'Fantech HG32 Loop 7.1 Neo Black — Suspension Headband & Over-Ear Cushions',
   },
 ];
 
@@ -78,10 +78,10 @@ export default function PrizeModal({ onClose }) {
         <div className="prize-modal-header">
           <div className="prize-champion-pill">🏆 GRAND CHAMPION WINNING PRIZE</div>
           <h2 id="prize-modal-title" className="prize-modal-title">
-            REDRAGON H260 RGB GAMING WHITE HEADSET
+            FANTECH HG32 LOOP 7.1 NEO RGB GAMING BLACK HEADSET
           </h2>
           <p className="prize-modal-subtitle">
-            Hylas White Edition • 50mm Surround Drivers • Dynamic RGB Backlighting
+            Loop 7.1 Neo Black Edition • Virtual 7.1 Surround • RGB Infinity Lighting
           </p>
         </div>
 

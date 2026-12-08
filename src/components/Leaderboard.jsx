@@ -27,7 +27,7 @@ export default function Leaderboard({ players, totalMatches }) {
             <span className="prize-btn-icon" aria-hidden="true">🏆</span>
             <span className="prize-btn-text-group">
               <span className="prize-btn-kicker">GRAND CHAMPION WINNING PRIZE</span>
-              <span className="prize-btn-headline">REDRAGON H260 RGB GAMING WHITE HEADSET</span>
+              <span className="prize-btn-headline">FANTECH HG32 LOOP 7.1 NEO RGB GAMING BLACK HEADSET</span>
             </span>
           </span>
           <span className="prize-btn-cta">
